@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div class="portfolio-container">
+        <div class="navbar">
+            <div class="full-logo">
+                <img src="images/img.svg">
+                <div class="logo">Portfolio</div>
+            </div>
+            <ul>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Skills">Skills</a></li>
+                <li><a href="#Experience">Experience</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Awards">Awards</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+
+            <div class="navbar-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <div id="menu-icon" class="menu-icon">
+                    <i class="fa-solid fa-bars"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-section" id="About">
+            <div class="left-container">
+
+                <div class="content">
+                    <h3>Hi, I am <br><span>Debarshi Chatterjee</span></h3>
+                    <h1>Assistant System Engineer at TCS</h1>
+                    <h1>I am a<span class="typing"></span></h1>
+                    <p> I am a motivated and versatile individual with a passion for AI and software development, always
+                        eager to learn, take on new challenges, and build impactful, high-quality solutions.</p>
+                    <a href="Resume.pdf" target="_blank"><button class="btn">Check Resume</button></a>
+                    <a href="https://github.com/Debarshi-IT"><button class="btn">Github Profile</button></a>
+                    <a href="https://www.linkedin.com/in/debarshi-chatterjee-4233a2254/"><button class="btn">LinkedIn
+                            Profile</button></a>
+                </div>
+            </div>
+            <div class="right-container">
+                <div class="design">
+                    <div class="circle"></div>
+                    <div class="circle" data-tilt></div>
+                </div>
+            </div>
+        </div>
+
+        <section class="skills-section" id="Skills">
+
+            <!-- Section Heading -->
+            <h2 class="skills-title">Skills</h2>
+
+            <p class="skills-desc">
+                This section showcases various technologies and tools commonly used in modern web development.
+            </p>
+
+
+            <!-- Parent Container (Holds All Skill Cards) -->
+            <div class="skills-container">
+
+                <!-- Frontend Card -->
+                <div class="skills-card" data-tilt data-tilt-max="35" data-tilt-perspective="1000"
+                    data-tilt-scale="1.1">
+                    <h3 class="card-title">Frontend</h3>
+                    <!-- Skills Grid -->
+                    <div class="skills-grid">
+                        <div class="skill">HTML</div>
+                        <div class="skill">CSS</div>
+                        <div class="skill">JavaScript</div>
+                        <div class="skill">TypeScript</div>
+                        <div class="skill">Redux</div>
+                        <div class="skill">Next.js</div>
+                        <div class="skill">Material UI</div>
+                    </div>
+                </div>
+
+
+                <!-- Programming Card -->
+                <div class="skills-card" data-tilt data-tilt-max="35" data-tilt-perspective="1000"
+                    data-tilt-scale="1.1">
+                    <h3 class="card-title">Programming</h3>
+                    <div class="skills-grid">
+                        <div class="skill">Python</div>
+                        <div class="skill">C++</div>
+                        <div class="skill">Java</div>
+                        <div class="skill">C</div>
+                        <div class="skill">Kotlin</div>
+                        <div class="skill">Node.js</div>
+                        <div class="skill">MySQL</div>
+                        <div class="skill">MongoDB</div>
+                    </div>
+                </div>
+
+                <!-- AI Tools Card -->
+                <div class="skills-card" data-tilt data-tilt-max="35" data-tilt-perspective="1000"
+                    data-tilt-scale="1.1">
+                    <h3 class="card-title">AI Tools</h3>
+                    <div class="skills-grid">
+                        <div class="skill">ChatGPT</div>
+                        <div class="skill">Gemini</div>
+                        <div class="skill">Antigravity</div>
+                        <div class="skill">Claude</div>
+                        <div class="skill">Copilot</div>
+                        <div class="skill">Grok</div>
+                        <div class="skill">Perplexity</div>
+                    </div>
+                </div>
+
+
+                <!-- Others Card -->
+                <div class="skills-card" data-tilt data-tilt-max="35" data-tilt-perspective="1000"
+                    data-tilt-scale="1.1">
+                    <h3 class="card-title">Others</h3>
+                    <div class="skills-grid">
+                        <div class="skill">Git</div>
+                        <div class="skill">GitHub</div>
+                        <div class="skill">GitLab</div>
+                        <div class="skill">Netlify</div>
+                        <div class="skill">VS Code</div>
+                        <div class="skill">Postman</div>
+                        <div class="skill">Figma</div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="experience-section" id="Experience">
+            <h2 class="section-title">Experience</h2>
+            <p class="section-desc">
+                My professional journey and the roles I've held in the industry.
+            </p>
+
+            <div class="timeline">
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Oct 2026 - Present</div>
+                        <h3 class="timeline-title">Assistant System Engineer</h3>
+                        <h4 class="timeline-subtitle">Tata Consultancy Services (TCS)</h4>
+                        <p class="timeline-text">
+                            Working as an Assistant System Engineer, contributing to enterprise-scale web applications,
+                            optimizing performance, and leveraging modern frontend/backend architectures.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Jun 2026 - Aug 2026</div>
+                        <h3 class="timeline-title">Artificial Intelligence Intern</h3>
+                        <h4 class="timeline-subtitle">Infosys Springboard</h4>
+                        <p class="timeline-text">Developed and tested AI models using Python, leveraging advanced prompt
+                            engineering to optimize natural language generation and model accuracy.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="timeline-content">
+                        <div class="timeline-date">Jun 2025 - Aug 2025</div>
+                        <h3 class="timeline-title">Data Science Intern</h3>
+                        <h4 class="timeline-subtitle">Celebal Technologies</h4>
+                        <p class="timeline-text">Developed data-driven solutions using Python and machine learning.
+                            Cleaned and analyzed complex datasets using Pandas/NumPy, building predictive machine
+                            learning models that optimized data workflows, and created insights through visualization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <section class="projects-section" id="Projects">
+
+            <!-- Section Title -->
+            <h2 class="projects-title">Projects</h2>
+
+            <p class="projects-desc">
+                I have worked on a wide range of projects. From web apps to android apps.
+                Here are some of my projects.
+            </p>
+
+            <!-- Filter Buttons -->
+            <div class="project-filter">
+
+                <button class="filter-btn active">ALL</button>
+                <button class="filter-btn">Web Apps</button>
+                <button class="filter-btn">AI/ML Projects</button>
+
+            </div>
+
+
+            <!-- Projects Container -->
+            <div class="projects-container">
+
+                <!-- Project Card 1 -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-img">
+                        <img src="images/Project 1.png" alt="Project 1" loading="lazy">
+                    </div>
+                    <h3 class="layer-title">Hybrid AI Car Driving Simulator</h3>
+                    <div class="project-layer">
+                        <p class="layer-desc">Built a 3D driving simulator using a hybrid AI architecture. Combined
+                            rule-based safety overrides with ML to significantly reduce collision rates vs pure ML
+                            models.</p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">Machine Learning</span>
+                            <span class="tech-pill">AI</span>
+                        </div>
+                        <div class="layer-links">
+                            <a href="https://github.com/Debarshi-IT"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-img">
+                        <img src="images/Project 2.png" alt="Project 2" loading="lazy">
+                    </div>
+                    <h3 class="layer-title">Clustering Customer Reviews</h3>
+                    <div class="project-layer">
+                        <p class="layer-desc">Market research tool for analyzing customer sentiment using ML.</p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">Machine Learning</span>
+                            <span class="tech-pill">NLP</span>
+                        </div>
+                        <div class="layer-links">
+                            <a href="https://github.com/Debarshi-IT"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://github.com/Debarshi-IT/Clustering-Customer-Reviews-for-Market-Research"
+                                target="_blank"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-img">
+                        <img src="images/Project 3.jpeg" alt="Project 3" loading="lazy">
+                    </div>
+                    <h3 class="layer-title">AI Virtual Assistant</h3>
+                    <div class="project-layer">
+                        <p class="layer-desc">An AI-powered virtual assistant that performs tasks through voice or text
+                            commands, using Artificial Intelligence and Natural Language Processing to automate and
+                            simplify everyday activities.</p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">Python</span>
+                            <span class="tech-pill">NLP</span>
+                            <span class="tech-pill">AI</span>
+                        </div>
+                        <div class="layer-links">
+                            <a href="https://github.com/Debarshi-IT"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://github.com/Debarshi-IT/AI-Virtual-Assistant" target="_blank"><i
+                                    class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="images/Project 4.jpeg" alt="Project 4" loading="lazy">
+                    </div>
+                    <h3 class="layer-title">Real Time Chat App</h3>
+                    <div class="project-layer">
+
+                        <p class="layer-desc">This project is a feature-rich, full-stack real-time communication
+                            platform that supports instant messaging, online presence tracking, and secure image
+                            sharing.</p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">React</span>
+                            <span class="tech-pill">Node.js</span>
+                            <span class="tech-pill">Socket.io</span>
+                            <span class="tech-pill">MongoDB</span>
+                        </div>
+                        <div class="layer-links">
+                            <a href="https://github.com/Debarshi-IT"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://github.com/Debarshi-IT/Real-Time-Chat-App" target="_blank"><i
+                                    class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 5 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="images/Project 5.png" alt="Project 5" loading="lazy">
+                    </div>
+                    <h3 class="layer-title">Food Ordering Website</h3>
+                    <div class="project-layer">
+
+                        <p class="layer-desc">A modern MERN-based food ordering app with menu browsing, cart, secure
+                            payments, and admin panel. </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">MongoDB</span>
+                            <span class="tech-pill">Express</span>
+                            <span class="tech-pill">React</span>
+                            <span class="tech-pill">Node.js</span>
+                        </div>
+                        <div class="layer-links">
+                            <a href="https://github.com/Debarshi-IT"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://github.com/Debarshi-IT/Food-Ordering-Website" target="_blank"><i
+                                    class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 6 -->
+                <div class="project-card" data-category="web">
+                    <div class="project-img">
+                        <img src="images/Project 6.jpeg" alt="Project 6" loading="lazy">
+                    </div>
+                    <h3 class="layer-title">3D Chess Game</h3>
+                    <div class="project-layer">
+
+                        <p class="layer-desc">A fully functional 3D Chess game built using HTML, CSS, JavaScript, and
+                            Three.js. </p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">HTML5</span>
+                            <span class="tech-pill">CSS3</span>
+                            <span class="tech-pill">JavaScript</span>
+                            <span class="tech-pill">Three.js</span>
+                        </div>
+                        <div class="layer-links">
+                            <a href="https://chess-3d-game.vercel.app/"><i
+                                    class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            <a href="https://github.com/Debarshi-IT/3D-Chess-Game" target="_blank"><i
+                                    class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project Card 7: DebBot -->
+                <div class="project-card" data-category="ai">
+                    <div class="project-img">
+                        <img src="images/Project 3.jpeg" alt="DebBot AI Assistant" loading="lazy">
+                    </div>
+                    <h3 class="layer-title">DebBot AI Portfolio Assistant</h3>
+                    <div class="project-layer">
+                        <p class="layer-desc">Custom rule-based NLP AI assistant built with Vanilla JS. Retrieves
+                            portfolio content from a structured knowledge base, guiding users dynamically to showcase
+                            key achievements.</p>
+                        <div class="tech-stack">
+                            <span class="tech-pill">JavaScript</span>
+                            <span class="tech-pill">HTML5</span>
+                            <span class="tech-pill">CSS3</span>
+                            <span class="tech-pill">NLP</span>
+                        </div>
+                        <div class="layer-links">
+                            <a href="#chatbot" id="open-chatbot-link" title="Open Chatbot"><i
+                                    class="fa-solid fa-comment-dots"></i></a>
+                            <a href="https://github.com/Debarshi-IT" target="_blank"><i
+                                    class="fa-brands fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="awards-section" id="Awards">
+            <h2 class="awards-title">Awards & Highlights</h2>
+            <p class="awards-desc">Recognitions and achievements in my journey.</p>
+
+            <div class="awards-container">
+                <div class="awards-halo-outer"></div>
+                <div class="awards-halo-inner"></div>
+                <div class="center-glow"></div>
+
+                <div class="orbit-container">
+                    <button class="year-btn active" data-year="2026" data-title="TCS CodeVita Ranker"
+                        data-desc="Recognized for strong performance in TCS CodeVita contest."
+                        data-long-desc="I achieved a global rank of 1217 in TCS CodeVita Season 13, demonstrating strong problem-solving ability and competitive coding skills."
+                        data-tags="Competitive Programming, Global Ranking, Coding Achievement"
+                        data-highlights="Secured Global Rank 1217 in CodeVita Season 13|Demonstrated strong algorithmic and logical skills|Showcased competitive programming excellence"
+                        data-image="images/Award 1.jpeg" style="top: 10%; left: 50%;">
+                        <span class="star">★</span> 2026
+                    </button>
+
+                    <button class="year-btn" data-year="2026"
+                        data-title="Research Publication: HYBRID AI CAR DRIVING SIMULATOR"
+                        data-desc="Recognized for publishing research in IJSREM Journal."
+                        data-long-desc="Published a research paper titled “Hybrid AI Car Driving Simulator” in IJSREM Journal (Volume 10, Issue 5, May 2026), recognizing work in AI-based driving simulation."
+                        data-tags="Research Publication, Artificial Intelligence, Simulation, IJSREM"
+                        data-highlights="Published in an international open-access journal|Indexed journal with Impact Factor: 8.659|Recognized by IJSREM Editor-in-Chief"
+                        data-image="images/Award 3.jpeg" style="top: 70%; left: 84.64%;">
+                        <span class="star">★</span> 2026
+                    </button>
+
+                    <button class="year-btn" data-year="2025" data-title="Young Turks 2025 – Top 5% Performer"
+                        data-desc="Awarded for exceptional aptitude and problem-solving performance in a national contest."
+                        data-long-desc="Awarded a Certificate of Merit for achieving 96.47 percentile in Naukri Campus Young Turks 2025, one of India’s largest skill assessment contests."
+                        data-tags="Aptitude & Skills Assessment, Naukri Campus, Certificate of Merit"
+                        data-highlights="Ranked 18,080 out of 3,85,926 participants|Placed among the top ~5% candidates nationwide|Recognized by leading industry experts and recruiters"
+                        data-image="images/Award 2.jpeg" style="top: 70%; left: 15.36%;">
+                        <span class="star">★</span> 2025
+                    </button>
+
+                </div>
+
+                <div class="center-content">
+                    <button class="center-btn" id="center-btn">
+                        <h3 id="award-title" class="award-center-title">TCS CodeVita Ranker</h3>
+                        <p id="award-desc" class="award-center-desc">Recognized for strong performance in TCS CodeVita
+                            contest.</p>
+                        <div class="award-underline"></div>
+                    </button>
+                </div>
+            </div>
+
+            <h3 class="cert-title">Certifications</h3>
+            <div class="marquee-container">
+                <div class="marquee-track">
+                    <div class="cert-pill">🏅 Python Data Structures – Coursera (University of Michigan)</div>
+                    <div class="cert-pill">🏅 Career Essentials in Generative AI – Microsoft and LinkedIn</div>
+                    <div class="cert-pill">🏅 Introduction to Data Science in Python – Coursera (University of Michigan)
+                    </div>
+                    <div class="cert-pill">🏅 Artificial Intelligence (Al) for Professionals – Udemy (Dey Academy)</div>
+                    <div class="cert-pill">🏅 GenAI Powered Data Analytics – Tata</div>
+                    <div class="cert-pill">🏅 Selenium Automation Testing with Java + AI – Udemy</div>
+                    <!-- Duplicated for infinite scroll -->
+                    <div class="cert-pill">🏅 Python Data Structures – Coursera (University of Michigan)</div>
+                    <div class="cert-pill">🏅 Career Essentials in Generative AI – Microsoft and LinkedIn</div>
+                    <div class="cert-pill">🏅 Introduction to Data Science in Python – Coursera (University of Michigan)
+                    </div>
+                    <div class="cert-pill">🏅 Artificial Intelligence (Al) for Professionals – Udemy (Dey Academy)</div>
+                    <div class="cert-pill">🏅 GenAI Powered Data Analytics – Tata</div>
+                    <div class="cert-pill">🏅 Selenium Automation Testing with Java + AI – Udemy</div>
+                </div>
+            </div>
+
+            <div id="award-modal" class="award-modal">
+                <div id="modal-overlay" class="modal-overlay"></div>
+                <div class="modal-content">
+                    <div class="modal-glow-pink"></div>
+                    <div class="modal-glow-indigo"></div>
+
+                    <div class="modal-inner">
+                        <div class="modal-header">
+                            <span id="modal-year" class="modal-year"></span>
+                            <div id="modal-tags" class="modal-tags"></div>
+                        </div>
+                        <h3 id="modal-title" class="modal-title"></h3>
+
+                        <div class="modal-image-container" style="display: none;">
+                            <img id="modal-image" src="images/Award 1.jpeg" alt="Award Image" />
+                        </div>
+
+                        <p id="modal-desc" class="modal-desc"></p>
+
+                        <ul id="modal-highlights" class="modal-highlights"></ul>
+
+                        <div class="modal-actions">
+                            <button id="modal-close" class="modal-close-btn">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section" id="Contact">
+
+            <h2 class="contact-title">Contact</h2>
+
+            <p class="contact-desc">
+                Feel free to reach out to me for any questions or opportunities!
+            </p>
+
+            <div class="contact-container">
+
+                <h3 class="contact-subtitle">Email Me 🚀</h3>
+
+                <form class="contact-form" action="https://formsubmit.co/debarshi.it.aec@gmail.com" method="POST">
+
+                    <input type="email" name="email" placeholder="Your Email" required>
+
+                    <input type="text" name="name" placeholder="Your Name" required>
+
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <input type="text" name="_subject" placeholder="Subject">
+
+                    <textarea name="message" rows="4" placeholder="Message" required></textarea>
+
+                    <button type="submit">Send</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+
+            <div class="footer-container">
+
+                <h2 class="footer-name">Debarshi Chatterjee</h2>
+
+                <!-- Social Icons -->
+                <div class="footer-social">
+
+                    <a href="https://www.facebook.com/share/1GAFzAMWFE/"><i class="fa-brands fa-facebook-f"></i></a>
+
+                    <a href="https://x.com/DebarshiChatt17"><i class="fa-brands fa-twitter"></i></a>
+
+                    <a href="https://www.linkedin.com/in/debarshi-chatterjee-4233a2254/"><i
+                            class="fa-brands fa-linkedin-in"></i></a>
+
+                    <a href="https://www.instagram.com/its_debarshi.tech?utm_source=qr&igsh=eDZoMm12MTlmcHo3"><i
+                            class="fa-brands fa-instagram"></i></a>
+
+                </div>
+
+
+                <p class="footer-copy">
+                    © 2026 Debarshi Chatterjee. All rights reserved.
+                </p>
+
+            </div>
+
+        </footer>
+
+        <!-- Chatbot Container -->
+        <div class="chatbot-container" id="chatbot">
+            <div class="chatbot-header">
+                <div class="bot-info">
+                    <img src="images/img.svg" alt="Bot">
+                    <div class="bot-details">
+                        <h4>DebBot</h4>
+                        <p>Online</p>
+                    </div>
+                </div>
+                <button class="close-chat" id="close-chat">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chat-messages">
+                <div class="message bot">
+                    Hi! I'm DebBot, a custom rule-based AI assistant built by Debarshi to help you navigate this
+                    portfolio. How can i help you today?
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chat-input" placeholder="Type a message...">
+                <button id="send-chat">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Chatbot FAB with Tooltip -->
+        <div class="chatbot-fab-container">
+            <span class="chatbot-tooltip">Try DebBot – Custom AI!</span>
+            <div class="chatbot-fab" id="chat-fab">
+                <i class="fa-solid fa-comment-dots"></i>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="tilt.jquery.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
